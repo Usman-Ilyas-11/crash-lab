@@ -1,0 +1,4 @@
+kernel=7.0.0-31-generic
+os=Ubuntu 26.04.1 LTS
+fs=tmpfs
+date=2026-12-19T10:39:03+05:00
